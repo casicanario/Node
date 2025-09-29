@@ -1,0 +1,21 @@
+{
+  "name": "proyecto-node-codenotch",
+  "version": "1.0.0",
+  "description": "Proyecto Node.js - Retos de aprendizaje con Express y async/await",
+  "main": "reto1.js",
+  "scripts": {
+    "start": "node reto1.js",
+    "dev": "node reto1.js",
+    "reto1": "node reto1.js",
+    "reto2": "node reto2.js",
+    "reto3": "node reto3.js",
+    "reto4": "node reto4.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["node", "express", "async", "await", "javascript"],
+  "author": "Codenotch Student",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
