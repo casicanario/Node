@@ -8,14 +8,22 @@
     "dev": "node reto1.js",
     "reto1": "node reto1.js",
     "reto2": "node reto2.js",
+    "books-api": "node reto2.js",
     "reto3": "node reto3.js",
     "reto4": "node reto4.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["node", "express", "async", "await", "javascript"],
+  "keywords": [
+    "node",
+    "express",
+    "async",
+    "await",
+    "javascript"
+  ],
   "author": "Codenotch Student",
   "license": "ISC",
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^5.1.0"
   }
 }
