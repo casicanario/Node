@@ -67,7 +67,7 @@ app.post('/bye', (req, res) => {
 });
 
 // Manejo de rutas no encontradas
-app.use('*', (req, res) => {
+app.use((req, res) => {
     const response = {
         ok: false,
         message: 'Ruta no encontrada',
