@@ -12,6 +12,12 @@
     "books-api": "node reto2.js",
     "books-array": "node reto3.js",
     "reto4": "node reto4.js",
+    "reto1-nuevo": "node reto1_nuevo.js",
+    "reto2-nuevo": "node reto2_nuevo.js",
+    "reto3-nuevo": "node reto3_nuevo.js",
+    "nuevo1": "node reto1_nuevo.js",
+    "nuevo2": "node reto2_nuevo.js",
+    "nuevo3": "node reto3_nuevo.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
