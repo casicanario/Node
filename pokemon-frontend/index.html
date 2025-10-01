@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon API - Reto Frontend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Buscador de Pokemon</h1>
+            <p>Consumiendo API externa de Pokemon</p>
+        </header>
+
+        <div class="search-section">
+            <form id="pokemonForm">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="pokemonName" 
+                        name="pokemonName" 
+                        placeholder="Ingresa el nombre de un Pokemon (ej: pikachu)" 
+                        required
+                    >
+                    <button type="submit">Buscar Pokemon</button>
+                </div>
+            </form>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <p>🔄 Buscando Pokemon...</p>
+        </div>
+
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <p>❌ Pokemon no encontrado. Intenta con otro nombre.</p>
+        </div>
+
+        <div id="pokemonResult" class="pokemon-result" style="display: none;">
+            <div class="pokemon-card">
+                <div class="pokemon-header">
+                    <h2 id="pokemonTitle"></h2>
+                    <span id="pokemonId" class="pokemon-id"></span>
+                </div>
+                
+                <div class="pokemon-image">
+                    <img id="pokemonImg" src="" alt="Pokemon">
+                </div>
+
+                <div class="pokemon-info">
+                    <h3>Información Básica</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <strong>Nombre:</strong>
+                            <span id="pokemonNameDisplay"></span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Altura:</strong>
+                            <span id="pokemonHeight"></span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Peso:</strong>
+                            <span id="pokemonWeight"></span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Experiencia Base:</strong>
+                            <span id="pokemonExperience"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pokemon-abilities">
+                    <h3>Habilidades</h3>
+                    <table id="abilitiesTable">
+                        <thead>
+                            <tr>
+                                <th>Habilidad</th>
+                                <th>Oculta</th>
+                                <th>Slot</th>
+                            </tr>
+                        </thead>
+                        <tbody id="abilitiesTableBody">
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pokemon-types">
+                    <h3>Tipos</h3>
+                    <div id="pokemonTypes" class="types-container">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Datos obtenidos de <a href="https://pokeapi.co/" target="_blank">PokeAPI</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
